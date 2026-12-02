@@ -38,7 +38,7 @@
 
 ‹𝟹 **Bias | Favorite Characters:** Sprout, Blot (from Dandy's World) ; Ivan, Mizi (from Alien Stage).
 
-♯ **Personality:** I'm very dry when being friend in short time. But everything needs time to change, you can understand more about me!
+♯ **Personality:** Only talk much with closed friends, sorry if I'm too dry with ya!
 ### ˖Ი𐑼⋆
 
 ---
